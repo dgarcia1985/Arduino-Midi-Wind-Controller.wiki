@@ -1,0 +1,13 @@
+# Cambio de canales y bancos de instrumentos
+
+El protocolo MIDI puede utilizar 16 canales distintos para transmitir información. También puede usar 128 programas a lo largo de varios bancos de programas. Este dispositivo MIDI permite cambiar entre los 16 canales y 128 programas. No he visto necesario implementar el cambio de banco. 
+
+## Cambio de canales
+Para cambiar de canales se debe pulsar los botones azul y amarillo de abajo a la izquierda de la botonera. Manteniendo esos botones pulsados podemos incrementar el canal pulsando el botón verde de abajo a la derecha o reducirlo pulsando el botón rojo de abajo a la derecha.   
+![botones para cambiar de canal](Img/boton-canal.svg)
+
+## Cambio de programa
+Para cambiar de programa pulsaremos de nuevo los botones azul y amarillo de la parte inferior izquierda en ese orden. Manteniendo esos botones pulsados podremos aumentar o disminuir el programa de 10 en 10 con los botones azul y rojo de la parte superior izquierda o de uno en uno con los botones azul y rojo de la parte superior derecha.   
+![Botones para cambiar de programa](Img/boton-programa.svg)
+
+<a href="1.5---Calibracion-de-sensores.md">Siguiente</a>
