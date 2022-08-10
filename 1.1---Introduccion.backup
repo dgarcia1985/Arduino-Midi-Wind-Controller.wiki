@@ -1,0 +1,8 @@
+# Introducción
+Para crear el prototipo de controlador Midi me propuse hacerlo con reaprovechando piezas de dispositivos electrónicos estropeados que tenía por casa. También me propuse montarlo utilizando la impresora 3D para la creación de elementos para sujetar componentes, todos los elementos están soldados directamente sobre los conectores de los distintos elementos electrónicos sin utilizar circuitos integrados.
+
+He agrupado cables con conectores JST de tal manera que el controlador tenga distintas partes que puedan ser desconectadas y reemplazadas en caso de avería.
+
+Vamos a ir viendo cada una de las partes:
+
+[1.1 - Boquilla](1.2---Modificando-la-dinamica)
