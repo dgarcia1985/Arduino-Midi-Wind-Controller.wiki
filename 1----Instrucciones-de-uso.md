@@ -1,5 +1,0 @@
-* [1.1 - Primeros Pasos](1.1---Primeros-Pasos)   
-* [1.2 - Modificando la dinámica del sonido](1.2---Modificando-la-dinamica)
-* [1.3 - Cambiando de Octava](1.3---Cambiando-de-octava)
-* [1.4 - Canales y Programas](1.4---Canales-y-programas)
-* [1.5 - Calibración de sensores](1.5---Calibracion-de-sensores)
